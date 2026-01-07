@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre les 27 Design Patterns - JS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>JS Patterns</h1>
+                <p>Guide Pratique</p>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Rechercher un pattern...">
+            </div>
+            <nav id="patternsList" class="patterns-list">
+                <!-- List items will be injected here -->
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h2 id="currentPatternTitle">Sélectionnez un pattern</h2>
+                <span class="category-badge" id="currentPatternCategory">Bienvenue</span>
+            </header>
+            
+            <div id="welcomeMessage" class="content-area welcome-active">
+                <div class="empty-state">
+                    <h3>Maîtrisez les Design Patterns</h3>
+                    <p>Découvrez 27 patterns essentiels expliqués simplement avec des exemples concrets en JavaScript.</p>
+                    <p>Sélectionnez un pattern dans le menu pour commencer.</p>
+                </div>
+            </div>
+
+            <div id="patternContent" class="content-area hidden">
+                <section class="explanation-section">
+                    <h3>Comprendre le concept</h3>
+                    <p id="patternDescription" class="description-text"></p>
+                    
+                    <div class="analogy-box">
+                        <h4>💡 L'Analogie Simple</h4>
+                        <p id="patternAnalogy"></p>
+                    </div>
+                </section>
+
+                <section class="code-section">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="implementation">Implémentation</button>
+                        <button class="tab-btn" data-tab="usage">Utilisation</button>
+                    </div>
+                    <div class="code-container">
+                        <pre><code id="codeBlock" class="language-javascript"></code></pre>
+                    </div>
+                </section>
+
+                <section class="demo-section">
+                    <h3>Démonstration Live</h3>
+                    <div class="demo-controls">
+                        <button id="runDemoBtn" class="primary-btn">Exécuter l'exemple</button>
+                        <button id="clearConsoleBtn" class="secondary-btn">Effacer</button>
+                    </div>
+                    <div class="console-output" id="consoleOutput">
+                        <div class="console-line info">// Le résultat apparaîtra ici...</div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="patterns.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
